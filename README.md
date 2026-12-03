@@ -1,5 +1,2 @@
 
-Este es  el primer commit que se hace en mi curos de linux autodidacta,
-donde estare practicando conceptos basicos de linux, redes y seguridad.
-
-Segundo git jejej
+Mi objetivo es aprender el manejo de linux, phyton y redes y ciberseguridad asi como hacking etico
